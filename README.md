@@ -12,8 +12,7 @@ Week1 - Assignments covered basic JavaScript concepts
 - Check whether a browser is Chrome and different test types (Smoke, Sanity, Regression)
 
 *Day4:*
-- In Break out assignment "print numbers that are divisible by '5' from 1 to 50"
- * Used for loop since the number of iterations was known in advance
+- In Break out assignment "print numbers that are divisible by '5' from 1 to 50": Used for loop since the number of iterations was known in advance
 
 - var vs let vs const
  * Declared browserVersion as a global constant with the value "Chrome".
