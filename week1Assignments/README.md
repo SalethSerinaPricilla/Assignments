@@ -13,7 +13,8 @@ _Day3: conditional statements, operators, and functions_
 
 _Day4:_
 
-- In Break out assignment "print numbers that are divisible by '5' from 1 to 50": Used for loop since the number of iterations was known in advance
+- In Break out assignment "print numbers that are divisible by '5' from 1 to 50"
+ * Used for loop since the number of iterations was known in advance
 
 - var vs let vs const
 
