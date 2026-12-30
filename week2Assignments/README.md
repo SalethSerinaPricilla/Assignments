@@ -1,15 +1,15 @@
 # week2: Assignments covered basic JavaScript concepts
 
-_Day1_:
+## Day1:
 
-_- breakOutAssignment 1: To print duplicates in an array_
+# breakOutAssignment 1: To print duplicates in an array
 
 - Used nested for loops to find duplicate numbers in an array
 - Used num.length in loop condition to control when the loop stops
 - Used j = i + 1 to start comparing from the next index instead of the same index
 - Used num[i] to print the duplicate value, num[j] would also return the same value when both are equal
 
-_- breakOutAssignment 2: reverse a String_
+# breakOutAssignment 2: reverse a String
 
 - Initialized the reverse variable with an empty string ("")
 - Used string.length - 1 to get the last index ("Testleaf" is 7)
@@ -17,21 +17,42 @@ _- breakOutAssignment 2: reverse a String_
 - used (--) decrement to decrease the index by 1 and move backwards through the string
 - used reverse = reverse + string[i] to add each character to the new string in reverse order.
 
-_- Home Assignments 1: Write JavaScript programs using different array methods instead of loops._
+# Home Assignments 1: Write JavaScript programs using different array methods instead of loops.
 
 - Used set of array methods to access, check, add, remove, and manipulate array elements without using loops
 
-_- Home Assignment 2: To find the total sum of all numbers present in an array_
+# Home Assignment 2: To find the total sum of all numbers present in an array
 
 - Declared the variable to store the sum
 - Used for loop to iterate through the array
 - Used the addition (+) operator to calculate the sum of all numbers
 
-_- Home Assignment 3: String Anagram_
+# Home Assignment 3: String Anagram
 
-_- Home Assignment 4: Reverse a string and check for palindromes_
+- Need assistance for string keyword manipulation 
 
-Tech stack
+
+
+# Home Assignment 4: Reverse a string and check for palindromes
+
+- created a function to reverse the string
+- used reverse = reverse + string[i] to add each character to the new string in reverse order
+- checked if the reverse string and original string are the same
+- Using checkPalindrome function with two different string values to check whether each one is a palindrome
+
+## Day2: Functions
+
+# Home Assignment: use callbacks to handle asynchronous tasks
+
+- Declared a global variable browser using const and assigned the value "Chrome" Since const is used so the variable cannot be reassigned
+- Created function as printBrowserVersion() to display the browser version using console.log()
+- Created function as checkBrowserVersion() that accepts callback function as an argument
+- Used setTimeout() to simulate a 2sec delay
+- Invoked the callback function using callback(browser) and passed the browser value to it
+- Called checkBrowserVersion() by passing printBrowserVersion as a callback function
+
+
+## Tech stack
 
 - JavaScript
 - Node.js
